@@ -1,4 +1,4 @@
-# Melanio J. Casipong Jr. (Boss Mel) — VA Portfolio
+# Melanio J. Casipong Jr. - Portfolio
 
 Live portfolio website showcasing my Virtual Assistant services, customer support workflows, and technical projects.
 
