@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melanio J. Casipong Jr. — Technical &amp; Customer Support VA</title>
+  <meta name="description" content="Portfolio of Melanio J. Casipong Jr., a Technical &amp; Customer Support Virtual Assistant with 4 years of US customer support experience and an engineering/software background.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#3F6A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AEF35E',
+        'light-on-secondary-container': '#426E00',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#96D947',
+        'dark-on-secondary': '#1E3700',
+        'dark-secondary-container': '#63A109',
+        'dark-on-secondary-container': '#162A00',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved || (prefersDark ? "dark" : "light");
+        if (theme === "dark") {
+          document.documentElement.classList.add("dark");
+        } else {
+          document.documentElement.classList.remove("dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-gutter-md focus:left-gutter-md focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded focus:bg-light-primary focus:text-light-on-primary font-label text-label-lg">
+    Skip to main content
+  </a>
+
+  <!-- Sticky Site Header -->
+  <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant">
+    <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="inline-flex items-center gap-gutter-sm group" aria-label="Melanio J. Casipong Jr. Home">
+        <span aria-hidden="true" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-headline text-title-md">
+          MC
+        </span>
+        <span class="flex flex-col">
+          <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Melanio J. Casipong Jr.</span>
+          <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Virtual Assistant</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-gutter-lg" aria-label="Primary navigation">
+        <a href="#services" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Services &amp; Tools</a>
+        <a href="#samples" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Work Samples</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+
+        <a href="mailto:your-email@example.com?subject=Virtual%20Assistant%20Inquiry%20%E2%80%94%20Melanio%20Casipong%20Jr." data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg">Hire Me</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Asymmetric Bento Hero Section -->
+    <section id="top" class="py-section">
+      <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left 7 Columns: Value Proposition & CTAs -->
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-low dark:border-dark-outline-variant">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Available for US and AU timezones" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary dark:bg-dark-secondary shrink-0"></span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Limay, Bataan, Philippines • Flexible for US &amp; AU Timezones
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              Melanio J. Casipong Jr.
+            </h1>
+            <p class="font-headline text-headline-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Technical &amp; Customer Support Virtual Assistant
+            </p>
+          </div>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+            With 4 years of US customer support experience, I help fast-moving teams resolve client tickets, streamline operations, and keep day-to-day workflows running smoothly. Backed by an engineering and software background, I pair calm, empathetic communication with strong technical troubleshooting to solve complex issues the first time.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="mailto:your-email@example.com?subject=Virtual%20Assistant%20Inquiry%20%E2%80%94%20Melanio%20Casipong%20Jr." data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg">Hire Me / Email</span>
+            </a>
+
+            <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+              <span data-design-text-token="label-lg">View GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: High-Contrast 30-Second Snapshot Bento Card -->
+        <aside class="lg:col-span-5" aria-label="Quick profile highlights">
+          <div class="rounded-xl bg-light-inverse-surface text-light-inverse-on-surface dark:bg-dark-surface-container-high dark:text-dark-on-surface p-gutter-xl border border-light-outline-variant/20 dark:border-dark-outline-variant flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-sm pb-gutter-md border-b border-light-outline/30 dark:border-dark-outline-variant">
+              <p class="font-mono text-label-sm uppercase tracking-wider text-light-inverse-on-surface dark:text-dark-on-surface-variant">
+                30-Second Snapshot
+              </p>
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">
+                Ready for US &amp; AU
+              </span>
+            </div>
+
+            <ul class="flex flex-col gap-gutter-lg">
+              <li class="flex flex-col gap-gutter-xs">
+                <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary tabular-nums">
+                  4+ Years
+                </span>
+                <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                  US Customer Support (Chat, Email, Tickets &amp; Escalations)
+                </span>
+              </li>
+              <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                  Tech-First
+                </span>
+                <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                  2 yrs in Electrical Engineering (UE Manila) &amp; Software Troubleshooting
+                </span>
+              </li>
+              <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                  US &amp; AU
+                </span>
+                <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                  Full Shift Overlap from Limay, Bataan, PH
+                </span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Core Services & Tools -->
+    <section id="services" class="py-section border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <p class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">
+            Capabilities
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Core Services &amp; Tools
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Structured support, dependable back-office operations, and modern technical fluency.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Service 1: Customer Support -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant">
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-container-low text-light-primary dark:bg-dark-surface-container-high dark:text-dark-primary" aria-hidden="true">
+              <span class="material-symbols-outlined text-[24px]">support_agent</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                Customer Support
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Calm, clear, and resolution-focused frontline support that protects brand trust and reduces repeat tickets.
+              </p>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>Live Chat &amp; Omnichannel Support</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>Email Support &amp; Inbox Triage</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>Ticketing Systems &amp; SLA Tracking</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>Tier 2 Escalations &amp; De-escalation</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Service 2: Admin & Operations -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant">
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-container-low text-light-primary dark:bg-dark-surface-container-high dark:text-dark-primary" aria-hidden="true">
+              <span class="material-symbols-outlined text-[24px]">assignment_turned_in</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                Admin &amp; Operations
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Organized execution for founders and operations leads who need reliable documentation and daily follow-through.
+              </p>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>Accurate Data Entry &amp; CRM Hygiene</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>SOP Documentation &amp; Playbooks</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>Calendar &amp; Inbox Management</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span>Technical &amp; Construction Admin Workflows</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Service 3: Technical & Tools -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant">
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-container-low text-light-primary dark:bg-dark-surface-container-high dark:text-dark-primary" aria-hidden="true">
+              <span class="material-symbols-outlined text-[24px]">terminal</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                Technical &amp; Tools
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Hands-on familiarity with modern productivity, database, AI, and developer collaboration platforms.
+              </p>
+            </header>
+            <div class="flex flex-wrap gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant" aria-label="Technical tools">
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">AWS Workspace</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Genesys</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Salesforce</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">NLS</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Stripe</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Alacriti</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Slack</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Workspace ONE Assist</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Google Workspace</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">MS Office</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">GitHub</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Supabase</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Google AI Studio</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Canva</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">AutoCAD</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Revit</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">SketchUp</span>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-high dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Enscape</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Samples (Interactive Tabbed Showcase) -->
+    <section id="samples" class="py-section bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <p class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">
+            Proof of Work
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Work Samples
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Switch between customer communication samples, an operational SOP preview, and shipped technical projects.
+          </p>
+        </div>
+
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+          <div role="tablist" aria-label="Work sample categories" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container dark:border-dark-outline-variant self-start">
+            <button role="tab" id="tab-support" aria-selected="true" aria-controls="panel-support" tabindex="0" class="tab-btn px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">1. Support Responses</span>
+            </button>
+            <button role="tab" id="tab-sop" aria-selected="false" aria-controls="panel-sop" tabindex="-1" class="tab-btn px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">2. Client Onboarding SOP</span>
+            </button>
+            <button role="tab" id="tab-projects" aria-selected="false" aria-controls="panel-projects" tabindex="-1" class="tab-btn px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">3. Technical Projects</span>
+            </button>
+          </div>
+
+          <!-- Sample 1: Mock Customer Support Responses -->
+          <div role="tabpanel" id="panel-support" aria-labelledby="tab-support" tabindex="0" class="tab-panel">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Scenario 01 -->
+              <article class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">Scenario 01</span>
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Delayed Order</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                  Proactive Delay &amp; Tracking Update
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <strong>Subject:</strong> Update on your order #48219 — new delivery window
+                </p>
+                <div class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <p>Hi Jordan,</p>
+                  <p class="text-pretty">
+                    Thank you for reaching out, and I apologize for the delay in getting order #48219 to you. I checked with our fulfillment carrier, and your package experienced a regional transit hold at the sorting hub, which pushed delivery back by 2 business days.
+                  </p>
+                  <p class="text-pretty">
+                    Your shipment is now moving again and is scheduled to arrive by <strong class="text-light-on-surface dark:text-dark-on-surface">Thursday, May 14</strong>. Here is your live tracking link so you can follow it directly: <code class="font-mono text-mono-md px-gutter-xs rounded bg-light-surface-container-high dark:bg-dark-surface-container-high">[Tracking Link]</code>.
+                  </p>
+                  <p class="text-pretty">
+                    As a thank-you for your patience, I have also applied a <strong class="text-light-on-surface dark:text-dark-on-surface">$10 credit</strong> to your account for your next order. Please reply if you need to update the delivery instructions—I’ll monitor this until it arrives safely.
+                  </p>
+                  <p class="pt-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">
+                    Best regards,<br>Melanio (Customer Support)
+                  </p>
+                </div>
+              </article>
+
+              <!-- Scenario 02 -->
+              <article class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">Scenario 02</span>
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Refund Request</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                  Empathetic Refund Confirmation
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <strong>Subject:</strong> Your refund for order #51042 has been processed
+                </p>
+                <div class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <p>Hi Taylor,</p>
+                  <p class="text-pretty">
+                    Thanks for letting us know that the item wasn’t the right fit for your setup. I completely understand, and I have gone ahead and processed a full refund of <strong class="text-light-on-surface dark:text-dark-on-surface">$64.00</strong> back to your original payment method.
+                  </p>
+                  <p class="text-pretty">
+                    Depending on your bank or card issuer, you should see the credit appear within <strong class="text-light-on-surface dark:text-dark-on-surface">3–5 business days</strong>. Your refund confirmation reference is <code class="font-mono text-mono-md px-gutter-xs rounded bg-light-surface-container-high dark:bg-dark-surface-container-high">RF-51042</code>, and there is no further action needed on your end.
+                  </p>
+                  <p class="text-pretty">
+                    If you’d ever like recommendations for an alternative model that fits your exact specs, just reply here and I’d be happy to help.
+                  </p>
+                  <p class="pt-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">
+                    Warm regards,<br>Melanio (Customer Support)
+                  </p>
+                </div>
+              </article>
+
+              <!-- Scenario 03 -->
+              <article class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">Scenario 03</span>
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Damaged Item</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                  Fast Replacement for Damaged Delivery
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <strong>Subject:</strong> Replacement on the way for your damaged item (#49305)
+                </p>
+                <div class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <p>Hi Alex,</p>
+                  <p class="text-pretty">
+                    I’m really sorry your order arrived damaged—that’s not the experience we want you to have. Thank you for sending over the photo; it gave us everything we needed to fix this right away.
+                  </p>
+                  <p class="text-pretty">
+                    I have placed a <strong class="text-light-on-surface dark:text-dark-on-surface">free priority replacement</strong> (Order #49305-R) with reinforced packaging, and you will receive tracking details within 24 hours. You do <strong class="text-light-on-surface dark:text-dark-on-surface">not</strong> need to ship the damaged unit back—feel free to recycle or dispose of it at your convenience.
+                  </p>
+                  <p class="text-pretty">
+                    I’ve also flagged the carrier incident with our warehouse QA team so we can prevent this on future shipments. Let me know if there’s anything else I can take care of for you.
+                  </p>
+                  <p class="pt-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">
+                    Best regards,<br>Melanio (Customer Support)
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Sample 2: 1-Page Client Onboarding SOP -->
+          <div role="tabpanel" id="panel-sop" aria-labelledby="tab-sop" tabindex="0" class="tab-panel" hidden>
+            <article class="rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="inline-flex items-center self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">
+                    SOP-OPS-01
+                  </span>
+                  <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
+                    1-Page Client Onboarding Standard Operating Procedure
+                  </h3>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-gutter-md font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span><strong class="text-light-on-surface dark:text-dark-on-surface">Owner:</strong> Operations / VA</span>
+                  <span><strong class="text-light-on-surface dark:text-dark-on-surface">Target SLA:</strong> Within 24 hrs of contract signature</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <p><strong class="text-light-on-surface dark:text-dark-on-surface">Purpose:</strong> Ensure every new client receives a consistent, zero-friction kickoff from signed agreement to active workspace access.</p>
+                <p><strong class="text-light-on-surface dark:text-dark-on-surface">Tools:</strong> Google Workspace, CRM / Tracker, Shared Drive, Calendar, Ticketing/Inbox.</p>
+              </div>
+
+              <ol class="flex flex-col gap-gutter-md">
+                <li class="flex items-start gap-gutter-md p-gutter-md rounded bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-mono text-label-sm shrink-0">01</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Verify Deal &amp; Create Client Record</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Confirm signed agreement and invoice payment status. Log client contact details, timezone, and primary scope in the CRM/tracker within 2 hours.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-gutter-md p-gutter-md rounded bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-mono text-label-sm shrink-0">02</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Provision Shared Workspace &amp; Folders</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Duplicate the Client Template Folder in Google Drive (<code class="font-mono text-mono-md">01_Contracts</code>, <code class="font-mono text-mono-md">02_SOPs</code>, <code class="font-mono text-mono-md">03_Deliverables</code>, <code class="font-mono text-mono-md">04_Assets</code>) and set view/edit permissions.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-gutter-md p-gutter-md rounded bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-mono text-label-sm shrink-0">03</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Send Welcome Email &amp; Intake Form</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Send the standardized Welcome Email with the 5-minute intake questionnaire (access credentials, communication preferences, and priority tasks).</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-gutter-md p-gutter-md rounded bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-mono text-label-sm shrink-0">04</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Schedule Kickoff Call &amp; Agenda</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Book a 30-minute kickoff aligned to the client’s timezone (US/AU). Attach the pre-filled agenda and confirm calendar invites 24 hours prior.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-gutter-md p-gutter-md rounded bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-mono text-label-sm shrink-0">05</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">QA Check &amp; Handoff to Active Support</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Verify all tool logins, test notification channels, mark onboarding checklist 100% complete, and post a concise Day-1 summary for stakeholders.</p>
+                  </div>
+                </li>
+              </ol>
+            </article>
+          </div>
+
+          <!-- Sample 3: Real Technical Projects -->
+          <div role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0" class="tab-panel" hidden>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- Project 1: RidePerfect-Tuner -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">
+                <div class="flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center gap-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Android App</span>
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">76+ Downloads on GitHub</span>
+                  </div>
+                  <header>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                      RidePerfect-Tuner
+                    </h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                    A practical Android utility built to help riders and mechanics dial in setup and tuning workflows cleanly. Demonstrates end-to-end software delivery, release packaging, issue tracking, and user-focused documentation on GitHub.
+                  </p>
+                </div>
+                <footer class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Android</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GitHub Releases</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Technical Docs</span>
+                  </div>
+                  <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                    View on GitHub →
+                  </a>
+                </footer>
+              </article>
+
+              <!-- Project 2: BuildWise -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">
+                <div class="flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center gap-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Software &amp; Workflow</span>
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Construction / Technical</span>
+                  </div>
+                  <header>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                      BuildWise
+                    </h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                    A technical/construction-focused project bridging structured engineering workflows with practical software tooling. Reflects hands-on experience organizing technical data, specs, and operational processes.
+                  </p>
+                </div>
+                <footer class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Engineering</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Workflow Design</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GitHub</span>
+                  </div>
+                  <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                    View on GitHub →
+                  </a>
+                </footer>
+              </article>
+            </div>
+
+            <!-- Public GitHub Releases (@MelzJean) -->
+            <div class="mt-gutter-lg p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
+                  Public GitHub Releases (@MelzJean)
+                </h3>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  Browse All Repositories →
+                </a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <a href="https://github.com/MelzJean/worship_him_apk/releases" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface font-medium">worship_him_apk</span>
+                      <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      Worship ministry toolkit for songs, chords, live setlists, Bible reading, and Adonai AI.
+                    </p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">v4.2.0 • 58+ APK DLs</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">14 Releases</span>
+                  </div>
+                </a>
+
+                <a href="https://github.com/MelzJean/WorshipHim_Music/releases" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface font-medium">WorshipHim_Music</span>
+                      <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      Kotlin Android worship music application with signed release APK builds.
+                    </p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">v3.0.2 • 45+ APK DLs</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">6 Releases</span>
+                  </div>
+                </a>
+
+                <a href="https://github.com/MelzJean/WarJenBarbershop/releases" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface font-medium">WarJenBarbershop</span>
+                      <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      WarJen Barbershop Android App built in Kotlin with release APK.
+                    </p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">v1.0.0 • 8+ APK DLs</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">1 Release</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-section border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg">
+        <div class="rounded-xl bg-light-primary text-light-on-primary dark:bg-dark-surface-container-high dark:text-dark-on-surface border border-light-primary dark:border-dark-outline-variant p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <p class="font-mono text-label-sm uppercase tracking-wider text-light-secondary-container dark:text-dark-secondary">
+              Get in Touch
+            </p>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary dark:text-dark-on-surface text-balance">
+              Ready to support your team.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-primary dark:text-dark-on-surface-variant text-pretty">
+              Based in <strong>Limay, Bataan, Philippines</strong> — available for full-time or part-time Virtual Assistant roles with flexible coverage for <strong>US &amp; AU timezones</strong>.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+            <a href="tel:+639534713271" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container tabular-nums">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+              <span>09534713271</span>
+            </a>
+            <a href="mailto:your-email@example.com?subject=Virtual%20Assistant%20Opportunity" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface dark:bg-dark-surface-container-low dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              <span>Email Me</span>
+            </a>
+            <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface dark:bg-dark-surface-container-low dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+              <span>GitHub (@MelzJean)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant py-gutter-lg">
+    <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+      <p>© <span id="current-year">2026</span> Melanio J. Casipong Jr. All rights reserved.</p>
+      <p>Limay, Bataan, Philippines • US &amp; AU Timezone Ready</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Theme Toggle
+      var toggleBtn = document.getElementById("theme-toggle");
+      var themeIcon = document.getElementById("theme-icon");
+
+      function syncThemeUI() {
+        var isDark = document.documentElement.classList.contains("dark");
+        if (toggleBtn) toggleBtn.setAttribute("aria-pressed", isDark ? "true" : "false");
+        if (themeIcon) themeIcon.textContent = isDark ? "light_mode" : "dark_mode";
+      }
+
+      syncThemeUI();
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", function () {
+          var isDark = document.documentElement.classList.toggle("dark");
+          try {
+            localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+          } catch (e) {}
+          syncThemeUI();
+        });
+      }
+
+      // Accessible Tabs
+      var tablist = document.querySelector('[role="tablist"]');
+      if (tablist) {
+        var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+        var panels = tabs.map(function (t) {
+          return document.getElementById(t.getAttribute("aria-controls"));
+        });
+
+        function activateTab(index) {
+          tabs.forEach(function (t, i) {
+            var active = i === index;
+            t.setAttribute("aria-selected", active ? "true" : "false");
+            t.setAttribute("tabindex", active ? "0" : "-1");
+            if (active) {
+              t.classList.add("bg-light-primary", "text-light-on-primary", "dark:bg-dark-primary", "dark:text-dark-on-primary");
+              t.classList.remove("text-light-on-surface-variant", "dark:text-dark-on-surface-variant");
+            } else {
+              t.classList.remove("bg-light-primary", "text-light-on-primary", "dark:bg-dark-primary", "dark:text-dark-on-primary");
+              t.classList.add("text-light-on-surface-variant", "dark:text-dark-on-surface-variant");
+            }
+            if (panels[i]) {
+              if (active) {
+                panels[i].removeAttribute("hidden");
+              } else {
+                panels[i].setAttribute("hidden", "");
+              }
+            }
+          });
+        }
+
+        tabs.forEach(function (tab, index) {
+          tab.addEventListener("click", function () {
+            activateTab(index);
+          });
+          tab.addEventListener("keydown", function (e) {
+            var nextIndex = null;
+            if (e.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+            else if (e.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+            else if (e.key === "Home") nextIndex = 0;
+            else if (e.key === "End") nextIndex = tabs.length - 1;
+
+            if (nextIndex !== null) {
+              e.preventDefault();
+              activateTab(nextIndex);
+              tabs[nextIndex].focus();
+            }
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
