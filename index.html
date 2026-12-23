@@ -1,12 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Melanio J. Casipong Jr. — Technical &amp; Customer Support VA</title>
   <meta name="description" content="Portfolio of Melanio J. Casipong Jr., a Technical &amp; Customer Support Virtual Assistant with 4 years of US customer support experience and an engineering/software background.">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+  <script id="tailwind-config" data-stitch-original-src="4ee68ad2e68e10d1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
 globalThis.tailwind.config = {
   darkMode: 'class',
@@ -166,7 +164,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem("portfolio-theme");
+        var saved = localStorage.getItem("boss-mel-theme");
         var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
         var theme = saved || (prefersDark ? "dark" : "light");
         if (theme === "dark") {
@@ -178,7 +176,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     })();
   </script>
 </head>
-<body class="min-h-screen bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container" data-stitch-vh="min-h-[1024px]===min-h-screen">
   <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-gutter-md focus:left-gutter-md focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded focus:bg-light-primary focus:text-light-on-primary font-label text-label-lg">
     Skip to main content
   </a>
@@ -198,16 +196,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <nav class="hidden md:flex items-center gap-gutter-lg" aria-label="Primary navigation">
         <a href="#services" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Services &amp; Tools</a>
+        <a href="#experience" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Experience</a>
         <a href="#samples" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Work Samples</a>
         <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Contact</a>
       </nav>
 
       <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
         <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
           <span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
         </button>
 
-        <a href="mailto:your-email@example.com?subject=Virtual%20Assistant%20Inquiry%20%E2%80%94%20Melanio%20Casipong%20Jr." data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <!-- COMPONENT: button-primary -->
+        <a href="mailto:casipong12345melanio@gmail.com?subject=Virtual%20Assistant%20Inquiry%20%E2%80%94%20Melanio%20Casipong" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
           <span data-design-text-token="label-lg">Hire Me</span>
         </a>
       </div>
@@ -221,6 +222,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <!-- Left 7 Columns: Value Proposition & CTAs -->
         <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
           <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant dark:bg-dark-surface-container-low dark:border-dark-outline-variant">
+            <!-- COMPONENT: badge-dot -->
             <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Available for US and AU timezones" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary dark:bg-dark-secondary shrink-0"></span>
             <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
               Limay, Bataan, Philippines • Flexible for US &amp; AU Timezones
@@ -229,7 +231,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="flex flex-col gap-gutter-sm">
             <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
-              Melanio J. Casipong Jr.
+              Melanio J.
+              <span class="text-light-primary dark:text-dark-primary">Casipong Jr.</span>
             </h1>
             <p class="font-headline text-headline-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
               Technical &amp; Customer Support Virtual Assistant
@@ -241,11 +244,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </p>
 
           <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-            <a href="mailto:your-email@example.com?subject=Virtual%20Assistant%20Inquiry%20%E2%80%94%20Melanio%20Casipong%20Jr." data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="mailto:casipong12345melanio@gmail.com?subject=Virtual%20Assistant%20Inquiry%20%E2%80%94%20Melanio%20Casipong" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
               <span data-design-text-token="label-lg">Hire Me / Email</span>
             </a>
 
+            <!-- COMPONENT: button-secondary -->
             <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
               <span data-design-text-token="label-lg">View GitHub</span>
@@ -416,6 +421,217 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </section>
 
+    <!-- Experience & Education -->
+    <section id="experience" class="py-section border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <p class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">
+            Track Record
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Experience &amp; Education
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Four years in US customer service, backed by legal liaison, collections, and electrical engineering training.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Left 8 Columns: Work Experience -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <!-- Role 1: Genpact -->
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex flex-wrap items-center gap-gutter-sm">
+                    <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                      Customer Service Representative
+                    </h3>
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">
+                      Genpact COE Verified
+                    </span>
+                  </div>
+                  <p class="font-body text-body-md text-light-primary dark:text-dark-primary">
+                    Genpact Services LLC (Philippines Branch) – Associate - BCM - Commercial Leasing &amp; Lending
+                  </p>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                  Oct 21, 2022 – Nov 26, 2026
+                </span>
+              </div>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Addressed customer service inquiries quickly and accurately across high-volume US queues.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Assisted customers with commercial leasing &amp; lending questions, billing/account concerns, and feedback.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Maintained positive scripting, managed live calls efficiently, and logged accurate after-call work notes.</span>
+                </li>
+              </ul>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span>Regular Employee • ID #740035653</span>
+                <span>COE Issued Nov 26, 2026 • HR: genpactphpemploymenthelpdesk@genpact.com</span>
+              </div>
+            </article>
+
+            <!-- Role 2 & 3 & 4 Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <!-- Role 2: Collection Specialist -->
+              <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">
+                      IMSI COE Verified
+                    </span>
+                    <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums shrink-0">
+                      Mar 1 – Apr 21, 2022
+                    </span>
+                  </div>
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
+                    Collection Agent
+                  </h3>
+                  <p class="font-body text-body-sm text-light-primary dark:text-dark-primary">
+                    Innovasia Manpower Services Inc. – Mariveles, Bataan
+                  </p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                    Achieved debt collection targets per company guidelines, followed up on overdue payments with empathy, and maintained positive client relationships.
+                  </p>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  COE Issued Aug 27, 2022 • Admin/HR: Marie Cris A. Paras
+                </div>
+              </article>
+
+              <!-- Role 3: Liaison Officer / Legal Secretary -->
+              <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">
+                      Fajardo &amp; Fajardo COE Verified
+                    </span>
+                    <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums shrink-0">
+                      May 2018 – Feb 2022
+                    </span>
+                  </div>
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
+                    Legal Secretary / Liaison Officer
+                  </h3>
+                  <p class="font-body text-body-sm text-light-primary dark:text-dark-primary text-balance">
+                    Fajardo &amp; Fajardo Associates Law Office – Quezon City
+                  </p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                    Processed, reviewed, and filed legal documents across NCR courts; tracked hearing outcomes, updated case files, and consolidated legal research.
+                  </p>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  COE Issued Aug 17, 2022 • Atty. Alejandro D. Fajardo Jr.
+                </div>
+              </article>
+            </div>
+
+            <!-- Role 4: Machine Operator -->
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
+                    Injection Molding Machine Operator
+                  </h3>
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">
+                    MHE COE Verified
+                  </span>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums shrink-0">
+                  Sep 2017 – Dec 2018
+                </span>
+              </div>
+              <p class="font-body text-body-sm text-light-primary dark:text-dark-primary">
+                Marisa Hermosado Enterprises – Cabuyao, Laguna
+              </p>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Operated injection molding equipment with precision, configured machine parameters to spec, and documented daily production output.
+              </p>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                COE Issued Aug 19, 2022 • Business Owner: Marisa B. Hermosado (09380091619)
+              </div>
+            </article>
+          </div>
+
+          <!-- Right 4 Columns: Education & Core Strengths -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-low text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">school</span>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                  Education
+                </h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <li class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
+                    University of the East (Manila)
+                  </span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    BS Electrical Engineering (2-Year Undergrad)
+                  </span>
+                  <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">
+                    2019 – 2022
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    Sto. Niño National High School
+                  </span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    SY 2015 – 2016
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    Sto. Niño Central School
+                  </span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    SY 2010 – 2011
+                  </span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">verified</span>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                  Core Strengths
+                </h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Intermediate-level Soft Skills &amp; Client Empathy</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Computer Literate (Tech-Savvy &amp; Rapid Learner)</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Knowledgeable in Basic Legal Procedure &amp; e-Filings</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary dark:text-dark-secondary mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Engineering Background (Electrical &amp; Civil CAD)</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Work Samples (Interactive Tabbed Showcase) -->
     <section id="samples" class="py-section bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant">
       <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
@@ -431,6 +647,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </p>
         </div>
 
+        <!-- COMPONENT: tabs-horizontal -->
         <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
           <div role="tablist" aria-label="Work sample categories" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container dark:border-dark-outline-variant self-start">
             <button role="tab" id="tab-support" aria-selected="true" aria-controls="panel-support" tabindex="0" class="tab-btn px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
@@ -602,27 +819,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Sample 3: Real Technical Projects -->
           <div role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0" class="tab-panel" hidden>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
-              <!-- Project 1: RidePerfect-Tuner -->
+              <!-- Project 1: Noise-Canceller-for-Windows -->
               <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">
                 <div class="flex flex-col gap-gutter-md">
-                  <div class="flex flex-wrap items-center gap-gutter-sm">
-                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Android App</span>
-                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">76+ Downloads on GitHub</span>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Windows Utility</span>
+                      <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">Clear-Call Audio</span>
+                    </div>
+                    <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-low text-light-primary dark:bg-dark-surface-container-high dark:text-dark-primary shrink-0" aria-hidden="true">
+                      <span class="material-symbols-outlined text-[20px]">graphic_eq</span>
+                    </span>
                   </div>
                   <header>
                     <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
-                      RidePerfect-Tuner
+                      Noise-Canceller-for-Windows
                     </h3>
                   </header>
                   <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
-                    A practical Android utility built to help riders and mechanics dial in setup and tuning workflows cleanly. Demonstrates end-to-end software delivery, release packaging, issue tracking, and user-focused documentation on GitHub.
+                    A desktop audio utility built to filter background noise on Windows—ensuring crisp, distraction-free voice clarity for live customer calls and remote team meetings.
                   </p>
                 </div>
                 <footer class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
                   <div class="flex flex-wrap gap-gutter-xs">
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Android</span>
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GitHub Releases</span>
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Technical Docs</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Windows</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Audio DSP</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Support-Ready</span>
                   </div>
                   <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
                     View on GitHub →
@@ -630,27 +852,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </footer>
               </article>
 
-              <!-- Project 2: BuildWise -->
+              <!-- Project 2: WorshipHim Cross-Platform Suite -->
               <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">
                 <div class="flex flex-col gap-gutter-md">
-                  <div class="flex flex-wrap items-center gap-gutter-sm">
-                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Software &amp; Workflow</span>
-                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Construction / Technical</span>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant dark:bg-dark-surface-container-high dark:text-dark-on-surface-variant font-mono text-label-sm">Multi-Platform</span>
+                      <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">Web + Android APK</span>
+                    </div>
+                    <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-low text-light-primary dark:bg-dark-surface-container-high dark:text-dark-primary shrink-0" aria-hidden="true">
+                      <span class="material-symbols-outlined text-[20px]">devices</span>
+                    </span>
                   </div>
                   <header>
                     <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
-                      BuildWise
+                      WorshipHim Suite &amp; Receiver
                     </h3>
                   </header>
                   <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
-                    A technical/construction-focused project bridging structured engineering workflows with practical software tooling. Reflects hands-on experience organizing technical data, specs, and operational processes.
+                    A connected ecosystem spanning <code class="font-mono text-mono-md">WorshipHim_Music</code>, <code class="font-mono text-mono-md">worship_him_apk</code>, and <code class="font-mono text-mono-md">worship-him-receiver</code>—demonstrating cross-device sync, APK packaging, and end-user troubleshooting.
                   </p>
                 </div>
                 <footer class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
                   <div class="flex flex-wrap gap-gutter-xs">
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Engineering</span>
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Workflow Design</span>
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GitHub</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Android APK</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Web App</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Receiver Sync</span>
                   </div>
                   <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
                     View on GitHub →
@@ -662,60 +889,81 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <!-- Public GitHub Releases (@MelzJean) -->
             <div class="mt-gutter-lg p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container dark:border-dark-outline-variant flex flex-col gap-gutter-md">
               <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
+                    Public GitHub Releases (@MelzJean)
+                  </h3>
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">
+                    110+ APK Downloads
+                  </span>
+                </div>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  View Releases →
+                </a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <a href="https://github.com/MelzJean/worship_him_apk/releases" target="_blank" rel="noopener noreferrer" class="p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">worship_him_apk</span>
+                    <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">v4.2.0 • 58+ APK DLs / 14 Releases</span>
+                </a>
+                <a href="https://github.com/MelzJean/WorshipHim_Music/releases" target="_blank" rel="noopener noreferrer" class="p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">WorshipHim_Music</span>
+                    <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">v3.0.2 • 45+ APK DLs / 6 Releases</span>
+                </a>
+                <a href="https://github.com/MelzJean/WarJenBarbershop/releases" target="_blank" rel="noopener noreferrer" class="p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">WarJenBarbershop</span>
+                    <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">v1.0.0 • 8+ APK DLs / 1 Release</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- All Top GitHub Repositories from Profile -->
+            <div class="mt-gutter-lg p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
                 <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
-                  Public GitHub Releases (@MelzJean)
+                  All Top GitHub Repositories (@MelzJean)
                 </h3>
                 <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
                   Browse All Repositories →
                 </a>
               </div>
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
-                <a href="https://github.com/MelzJean/worship_him_apk/releases" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
-                  <div class="flex flex-col gap-gutter-xs">
-                    <div class="flex items-center justify-between gap-gutter-sm">
-                      <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface font-medium">worship_him_apk</span>
-                      <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
-                    </div>
-                    <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                      Worship ministry toolkit for songs, chords, live setlists, Bible reading, and Adonai AI.
-                    </p>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">v4.2.0 • 58+ APK DLs</span>
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">14 Releases</span>
-                  </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-sm">
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">WorshipHim_Music</span>
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
                 </a>
-
-                <a href="https://github.com/MelzJean/WorshipHim_Music/releases" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
-                  <div class="flex flex-col gap-gutter-xs">
-                    <div class="flex items-center justify-between gap-gutter-sm">
-                      <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface font-medium">WorshipHim_Music</span>
-                      <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
-                    </div>
-                    <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                      Kotlin Android worship music application with signed release APK builds.
-                    </p>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">v3.0.2 • 45+ APK DLs</span>
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">6 Releases</span>
-                  </div>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">worship-him-receiver</span>
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
                 </a>
-
-                <a href="https://github.com/MelzJean/WarJenBarbershop/releases" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
-                  <div class="flex flex-col gap-gutter-xs">
-                    <div class="flex items-center justify-between gap-gutter-sm">
-                      <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface font-medium">WarJenBarbershop</span>
-                      <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
-                    </div>
-                    <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                      WarJen Barbershop Android App built in Kotlin with release APK.
-                    </p>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm">v1.0.0 • 8+ APK DLs</span>
-                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">1 Release</span>
-                  </div>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">Noise-Canceller-for-Windows</span>
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                </a>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">worship_him_apk</span>
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                </a>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">snnhs-portal</span>
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                </a>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">worship_him</span>
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+                </a>
+                <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface">WarJenBarbershop</span>
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
                 </a>
               </div>
             </div>
@@ -745,9 +993,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
               <span>09534713271</span>
             </a>
-            <a href="mailto:your-email@example.com?subject=Virtual%20Assistant%20Opportunity" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface dark:bg-dark-surface-container-low dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <a href="mailto:casipong12345melanio@gmail.com?subject=Virtual%20Assistant%20Opportunity" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface dark:bg-dark-surface-container-low dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
-              <span>Email Me</span>
+              <span>casipong12345melanio@gmail.com</span>
             </a>
             <a href="https://github.com/MelzJean?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface dark:bg-dark-surface-container-low dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
@@ -784,7 +1032,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         toggleBtn.addEventListener("click", function () {
           var isDark = document.documentElement.classList.toggle("dark");
           try {
-            localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+            localStorage.setItem("boss-mel-theme", isDark ? "dark" : "light");
           } catch (e) {}
           syncThemeUI();
         });
@@ -841,5 +1089,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
     })();
   </script>
-</body>
-</html>
+
+
+</body></html>
