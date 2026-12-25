@@ -1,6 +1,6 @@
 (function () {
   // Accessible Tabs / Filterable Work Samples
-  var tablist = document.querySelector('[role="tablist"]');
+  var tablist = document.querySelector('#tabs-horizontal [role="tablist"]');
   if (tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
     var allPanels = ["panel-support", "panel-sop", "panel-projects"]
