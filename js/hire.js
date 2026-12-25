@@ -40,7 +40,22 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var brief = buildBrief();
-      window.location.href = "mailto:casipong12345melanio@gmail.com?subject=" + encodeURIComponent(brief.subject) + "&body=" + encodeURIComponent(brief.body);
+      var mailtoUrl = "mailto:casipong12345melanio@gmail.com?subject=" + encodeURIComponent(brief.subject) + "&body=" + encodeURIComponent(brief.body);
+      var a = document.createElement("a");
+      a.href = mailtoUrl;
+      a.style.display = "none";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    });
+  }
+
+  var openGmailBtn = document.getElementById("open-gmail-btn");
+  if (openGmailBtn) {
+    openGmailBtn.addEventListener("click", function () {
+      var brief = buildBrief();
+      var gmailUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=casipong12345melanio@gmail.com&su=" + encodeURIComponent(brief.subject) + "&body=" + encodeURIComponent(brief.body);
+      window.open(gmailUrl, "_blank", "noopener,noreferrer");
     });
   }
 
