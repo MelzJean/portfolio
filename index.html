@@ -239,6 +239,52 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       animation: scrollPop 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
+    @keyframes deckDealNext {
+      0% {
+        opacity: 0.45;
+        transform: translate3d(32px, -10px, 0) rotate(3.2deg) scale(0.95);
+      }
+      65% {
+        opacity: 1;
+        transform: translate3d(-3px, 2px, 0) rotate(-0.5deg) scale(1.01);
+      }
+      100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+      }
+    }
+
+    @keyframes deckDealPrev {
+      0% {
+        opacity: 0.45;
+        transform: translate3d(-32px, -10px, 0) rotate(-3.2deg) scale(0.95);
+      }
+      65% {
+        opacity: 1;
+        transform: translate3d(3px, 2px, 0) rotate(0.5deg) scale(1.01);
+      }
+      100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+      }
+    }
+
+    .deck-deal-next {
+      animation: deckDealNext 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .deck-deal-prev {
+      animation: deckDealPrev 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .deck-stack:hover .deck-back-1 {
+      transform: translate3d(6px, 4px, 0) rotate(2deg);
+    }
+
+    .deck-stack:hover .deck-back-2 {
+      transform: translate3d(-6px, 8px, 0) rotate(-2.5deg);
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .hero-stagger-1,
@@ -249,7 +295,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       .orb-float-delayed,
       .pulse-ring,
       .panel-reveal,
-      .scroll-pop {
+      .scroll-pop,
+      .deck-deal-next,
+      .deck-deal-prev {
         animation: none !important;
       }
     }
@@ -278,7 +326,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <header class="sticky top-0 z-30 backdrop-blur-xl backdrop-saturate-150 bg-light-surface/75 dark:bg-dark-surface/75 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
     <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
       <a href="#top" class="inline-flex items-center gap-gutter-sm group" aria-label="Melanio J. Casipong Jr. Home">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXC6V_d7WYVQ24zBnXXA6MhX6v-QB_V_aCHLs7s7ZGn7DjXX_Cr_zxMtVrqTIVqGixdU1Hw3YsBCZZxFyl-DaBppriJcjzNxIP5MZncu0g82vlZFBkHAiEiFr5lCst2yvDAZXZmTZ_Ook0Iv9Jj_yz5A0qI6c2gOyMhWZkflOnYUKdFFjbAjZxkN3A5IpQdQ9C-u550fCO-GOxLl2MTFrrNCsat9uu9hTwUa6-Z4IRIPdSZcSHyYcUufM" alt aria-hidden="true" class="w-10 h-10 rounded-full object-cover object-top bg-light-surface-container-lowest ring-2 ring-light-primary/30 dark:ring-dark-primary/40 shrink-0">
+        <img src="images/image_1.png" alt aria-hidden="true" class="w-10 h-10 rounded-full object-cover object-top bg-light-surface-container-lowest ring-2 ring-light-primary/30 dark:ring-dark-primary/40 shrink-0">
         <span class="flex flex-col">
           <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Melanio J. Casipong Jr.</span>
           <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Technical &amp; Customer Support</span>
@@ -379,52 +427,134 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </div>
 
-        <!-- Right 5 Columns: High-Contrast 30-Second Snapshot Bento Card -->
-        <aside class="hero-stagger-4 lg:col-span-5" aria-label="Quick profile highlights">
-          <div class="rounded-xl bg-light-inverse-surface text-light-inverse-on-surface dark:bg-dark-surface-container-high dark:text-dark-on-surface p-gutter-xl border border-light-outline-variant/20 dark:border-dark-outline-variant flex flex-col gap-gutter-lg transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1">
-            <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline/30 dark:border-dark-outline-variant">
-              <div class="flex items-center gap-gutter-md">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXC6V_d7WYVQ24zBnXXA6MhX6v-QB_V_aCHLs7s7ZGn7DjXX_Cr_zxMtVrqTIVqGixdU1Hw3YsBCZZxFyl-DaBppriJcjzNxIP5MZncu0g82vlZFBkHAiEiFr5lCst2yvDAZXZmTZ_Ook0Iv9Jj_yz5A0qI6c2gOyMhWZkflOnYUKdFFjbAjZxkN3A5IpQdQ9C-u550fCO-GOxLl2MTFrrNCsat9uu9hTwUa6-Z4IRIPdSZcSHyYcUufM" alt="Melanio J. Casipong Jr." class="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover object-top bg-light-surface-container-lowest ring-2 ring-light-secondary-container/70 dark:ring-dark-secondary/60 shrink-0">
-                <div class="flex flex-col gap-gutter-xs">
-                  <p class="font-mono text-label-sm uppercase tracking-wider text-light-inverse-on-surface dark:text-dark-on-surface-variant">
-                    30-Second Snapshot
-                  </p>
-                  <p class="font-title text-title-md text-light-inverse-on-surface dark:text-dark-on-surface">
-                    Melanio Casipong Jr.
-                  </p>
+        <!-- Right 5 Columns: Interactive 3-Card Snapshot Deck -->
+        <aside class="hero-stagger-4 lg:col-span-5" aria-label="Quick profile card deck">
+          <div class="deck-stack relative pb-gutter-md">
+            <!-- Stacked Deck Back Layers -->
+            <div aria-hidden="true" class="deck-back-2 pointer-events-none absolute inset-x-4 top-4 bottom-0 rounded-xl bg-light-secondary-container/85 dark:bg-dark-secondary-container/65 border border-light-outline-variant/30 dark:border-dark-outline-variant/40 -z-20 -rotate-2 transition-transform duration-surface-enter ease-surface-enter"></div>
+            <div aria-hidden="true" class="deck-back-1 pointer-events-none absolute inset-x-2 top-2 bottom-2 rounded-xl bg-light-primary-container dark:bg-dark-surface-container border border-light-outline-variant/40 dark:border-dark-outline-variant -z-10 rotate-1 transition-transform duration-surface-enter ease-surface-enter"></div>
+
+            <!-- Active Front Card -->
+            <div id="snapshot-deck-card" class="rounded-xl bg-light-inverse-surface text-light-inverse-on-surface dark:bg-dark-surface-container-high dark:text-dark-on-surface p-gutter-xl border border-light-outline-variant/20 dark:border-dark-outline-variant flex flex-col gap-gutter-lg cursor-pointer select-none" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Profile highlights card deck">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline/30 dark:border-dark-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="images/image_1.png" alt="Melanio J. Casipong Jr." class="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover object-top bg-light-surface-container-lowest ring-2 ring-light-secondary-container/70 dark:ring-dark-secondary/60 shrink-0">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <p id="deck-eyebrow" class="font-mono text-label-sm uppercase tracking-wider text-light-inverse-on-surface dark:text-dark-on-surface-variant">
+                      01 / 03 • Snapshot
+                    </p>
+                    <p class="font-title text-title-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                      Melanio Casipong Jr.
+                    </p>
+                  </div>
+                </div>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm shrink-0">
+                  Ready for US &amp; AU
+                </span>
+              </div>
+
+              <!-- Slide 1: 30-Second Snapshot -->
+              <ul data-deck-slide="0" class="flex flex-col gap-gutter-lg">
+                <li class="flex flex-col gap-gutter-xs">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary tabular-nums">
+                    4+ Years
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    US Customer Support (Chat, Email, Tickets &amp; Escalations)
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                    Tech-First
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    2 yrs in Electrical Engineering (UE Manila) &amp; Software Troubleshooting
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                    US &amp; AU
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    Full Shift Overlap from Limay, Bataan, PH
+                  </span>
+                </li>
+              </ul>
+
+              <!-- Slide 2: Verified Track Record -->
+              <ul data-deck-slide="1" hidden class="flex flex-col gap-gutter-lg">
+                <li class="flex flex-col gap-gutter-xs">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary tabular-nums">
+                    4 COEs
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    Verified roles at Genpact, IMSI, Fajardo Law &amp; MHE
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                    Genpact US
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    Commercial Leasing &amp; Lending CSR (2022 – 2026)
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                    First-Contact
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    Calm de-escalation, billing accuracy &amp; clean CRM notes
+                  </span>
+                </li>
+              </ul>
+
+              <!-- Slide 3: Tools & Technical Stack -->
+              <ul data-deck-slide="2" hidden class="flex flex-col gap-gutter-lg">
+                <li class="flex flex-col gap-gutter-xs">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary tabular-nums">
+                    18+ Tools
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    Salesforce, Genesys, AWS, Stripe, Slack &amp; Google Workspace
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                    Builder Mindset
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    GitHub, Supabase &amp; Windows/Android software debugging
+                  </span>
+                </li>
+                <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                  <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
+                    CAD &amp; Ops
+                  </span>
+                  <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
+                    AutoCAD, Revit, SketchUp &amp; SOP playbook documentation
+                  </span>
+                </li>
+              </ul>
+
+              <!-- Deck Controls -->
+              <div class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
+                <div class="flex items-center gap-gutter-xs" role="tablist" aria-label="Choose profile card">
+                  <button type="button" data-deck-dot="0" aria-label="Card 1 of 3" aria-selected="true" class="h-2 w-6 rounded-full bg-light-secondary-container dark:bg-dark-secondary transition-colors duration-state-change"></button>
+                  <button type="button" data-deck-dot="1" aria-label="Card 2 of 3" aria-selected="false" class="h-2 w-2 rounded-full bg-light-outline/50 dark:bg-dark-outline/50 hover:bg-light-inverse-on-surface/70 transition-colors duration-state-change"></button>
+                  <button type="button" data-deck-dot="2" aria-label="Card 3 of 3" aria-selected="false" class="h-2 w-2 rounded-full bg-light-outline/50 dark:bg-dark-outline/50 hover:bg-light-inverse-on-surface/70 transition-colors duration-state-change"></button>
+                </div>
+
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" id="deck-prev" aria-label="Previous card" class="inline-flex items-center justify-center w-8 h-8 rounded-full border border-light-outline/40 dark:border-dark-outline-variant text-light-inverse-on-surface dark:text-dark-on-surface hover:bg-light-secondary-container hover:text-light-on-secondary-container dark:hover:bg-dark-secondary-container dark:hover:text-dark-on-secondary-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                  </button>
+                  <button type="button" id="deck-next" aria-label="Next card" class="inline-flex items-center justify-center w-8 h-8 rounded-full border border-light-outline/40 dark:border-dark-outline-variant text-light-inverse-on-surface dark:text-dark-on-surface hover:bg-light-secondary-container hover:text-light-on-secondary-container dark:hover:bg-dark-secondary-container dark:hover:text-dark-on-secondary-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                  </button>
                 </div>
               </div>
-              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm shrink-0">
-                Ready for US &amp; AU
-              </span>
             </div>
-
-            <ul class="flex flex-col gap-gutter-lg">
-              <li class="flex flex-col gap-gutter-xs">
-                <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary tabular-nums">
-                  4+ Years
-                </span>
-                <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
-                  US Customer Support (Chat, Email, Tickets &amp; Escalations)
-                </span>
-              </li>
-              <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
-                <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
-                  Tech-First
-                </span>
-                <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
-                  2 yrs in Electrical Engineering (UE Manila) &amp; Software Troubleshooting
-                </span>
-              </li>
-              <li class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline/30 dark:border-dark-outline-variant">
-                <span class="font-display text-headline-md text-light-secondary-container dark:text-dark-secondary">
-                  US &amp; AU
-                </span>
-                <span class="font-body text-body-md text-light-inverse-on-surface dark:text-dark-on-surface">
-                  Full Shift Overlap from Limay, Bataan, PH
-                </span>
-              </li>
-            </ul>
           </div>
         </aside>
       </div>
@@ -1294,6 +1424,90 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           });
         }, { threshold: 0.12 });
         revealTargets.forEach(function (el) { io.observe(el); });
+      }
+
+      // Interactive Hero Card Deck
+      var deckCard = document.getElementById("snapshot-deck-card");
+      if (deckCard) {
+        var deckSlides = Array.prototype.slice.call(deckCard.querySelectorAll("[data-deck-slide]"));
+        var deckDots = Array.prototype.slice.call(deckCard.querySelectorAll("[data-deck-dot]"));
+        var deckEyebrow = document.getElementById("deck-eyebrow");
+        var prevBtn = document.getElementById("deck-prev");
+        var nextBtn = document.getElementById("deck-next");
+        var deckLabels = [
+          "01 / 03 \u2022 Snapshot",
+          "02 / 03 \u2022 Track Record",
+          "03 / 03 \u2022 Tech Stack"
+        ];
+        var currentDeckIndex = 0;
+
+        function showDeckCard(nextIndex, direction) {
+          var total = deckSlides.length;
+          currentDeckIndex = (nextIndex + total) % total;
+
+          deckSlides.forEach(function (slide, i) {
+            if (i === currentDeckIndex) {
+              slide.removeAttribute("hidden");
+            } else {
+              slide.setAttribute("hidden", "");
+            }
+          });
+
+          deckDots.forEach(function (dot, i) {
+            var active = i === currentDeckIndex;
+            dot.setAttribute("aria-selected", active ? "true" : "false");
+            if (active) {
+              dot.classList.add("w-6", "bg-light-secondary-container", "dark:bg-dark-secondary");
+              dot.classList.remove("w-2", "bg-light-outline/50", "dark:bg-dark-outline/50");
+            } else {
+              dot.classList.remove("w-6", "bg-light-secondary-container", "dark:bg-dark-secondary");
+              dot.classList.add("w-2", "bg-light-outline/50", "dark:bg-dark-outline/50");
+            }
+          });
+
+          if (deckEyebrow) {
+            deckEyebrow.textContent = deckLabels[currentDeckIndex] || "";
+          }
+
+          deckCard.classList.remove("deck-deal-next", "deck-deal-prev");
+          void deckCard.offsetWidth;
+          deckCard.classList.add(direction === "prev" ? "deck-deal-prev" : "deck-deal-next");
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            showDeckCard(currentDeckIndex - 1, "prev");
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            showDeckCard(currentDeckIndex + 1, "next");
+          });
+        }
+
+        deckDots.forEach(function (dot, i) {
+          dot.addEventListener("click", function (e) {
+            e.stopPropagation();
+            showDeckCard(i, i < currentDeckIndex ? "prev" : "next");
+          });
+        });
+
+        deckCard.addEventListener("click", function () {
+          showDeckCard(currentDeckIndex + 1, "next");
+        });
+
+        deckCard.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowRight") {
+            e.preventDefault();
+            showDeckCard(currentDeckIndex + 1, "next");
+          } else if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            showDeckCard(currentDeckIndex - 1, "prev");
+          }
+        });
       }
     })();
   </script>
