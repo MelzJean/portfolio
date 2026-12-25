@@ -1,14 +1,16 @@
 (function () {
   // Accessible Tabs / Filterable Work Samples
-  var tablist = document.querySelector('[role="tablist"][aria-label="Work sample categories"]');
-  if (tablist) {
-    var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
-    var allPanels = ["panel-support", "panel-sop", "panel-projects"]
-      .map(function (id) { return document.getElementById(id); })
-      .filter(Boolean);
+  var tabs = ["tab-all", "tab-support", "tab-sop", "tab-projects"]
+    .map(function (id) { return document.getElementById(id); })
+    .filter(Boolean);
+  var allPanels = ["panel-support", "panel-sop", "panel-projects"]
+    .map(function (id) { return document.getElementById(id); })
+    .filter(Boolean);
 
+  if (tabs.length && allPanels.length) {
     function activateTab(index) {
       var activeTab = tabs[index];
+      if (!activeTab) return;
       var targetIds = (activeTab.getAttribute("aria-controls") || "").split(/\s+/).filter(Boolean);
 
       tabs.forEach(function (t, i) {
@@ -28,11 +30,14 @@
         var shouldShow = targetIds.indexOf(panel.id) !== -1;
         if (shouldShow) {
           panel.removeAttribute("hidden");
-          panel.classList.remove("panel-reveal");
+          panel.classList.remove("hidden", "panel-reveal");
+          panel.style.display = "";
           void panel.offsetWidth;
           panel.classList.add("panel-reveal");
         } else {
           panel.setAttribute("hidden", "");
+          panel.classList.add("hidden");
+          panel.style.display = "none";
           panel.classList.remove("panel-reveal");
         }
       });

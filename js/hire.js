@@ -3,6 +3,32 @@
   var selectedTz = "US Eastern / Pacific";
   var selectedRole = "Technical & Customer Support";
 
+  var nameInput = document.getElementById("inq-name");
+  var companyInput = document.getElementById("inq-company");
+  var notesInput = document.getElementById("inq-notes");
+  var sendMailtoBtn = document.getElementById("send-mailto-btn");
+  var openGmailBtn = document.getElementById("open-gmail-btn");
+  var helperNote = document.getElementById("mailto-helper-note");
+
+  function buildBrief() {
+    var name = (nameInput && nameInput.value || "").trim() || "Hiring Team";
+    var company = (companyInput && companyInput.value || "").trim();
+    var notes = (notesInput && notesInput.value || "").trim() || "Interested in discussing support coverage and availability.";
+    var subject = selectedRole + (company ? " \u2014 " + company : "");
+    var body = "Hi Melanio,\n\nName: " + name + (company ? "\nCompany: " + company : "") + "\nRole Focus: " + selectedRole + "\nPreferred Timezone: " + selectedTz + "\n\nDetails:\n" + notes + "\n";
+    return { subject: subject, body: body };
+  }
+
+  function syncInquiryLinks() {
+    var brief = buildBrief();
+    if (sendMailtoBtn) {
+      sendMailtoBtn.href = "mailto:casipong12345melanio@gmail.com?subject=" + encodeURIComponent(brief.subject) + "&body=" + encodeURIComponent(brief.body);
+    }
+    if (openGmailBtn) {
+      openGmailBtn.href = "https://mail.google.com/mail/?view=cm&fs=1&to=casipong12345melanio@gmail.com&su=" + encodeURIComponent(brief.subject) + "&body=" + encodeURIComponent(brief.body);
+    }
+  }
+
   function wirePills(selector, onSelect) {
     var pills = Array.prototype.slice.call(document.querySelectorAll(selector));
     pills.forEach(function (pill) {
@@ -19,6 +45,7 @@
           }
         });
         onSelect(pill);
+        syncInquiryLinks();
       });
     });
   }
@@ -26,36 +53,38 @@
   wirePills(".tz-pill", function (p) { selectedTz = p.getAttribute("data-tz") || selectedTz; });
   wirePills(".role-pill", function (p) { selectedRole = p.getAttribute("data-role") || selectedRole; });
 
-  function buildBrief() {
-    var name = (document.getElementById("inq-name").value || "").trim() || "Hiring Team";
-    var company = (document.getElementById("inq-company").value || "").trim();
-    var notes = (document.getElementById("inq-notes").value || "").trim() || "Interested in discussing support coverage and availability.";
-    var subject = selectedRole + (company ? " \u2014 " + company : "");
-    var body = "Hi Melanio,\n\nName: " + name + (company ? "\nCompany: " + company : "") + "\nRole Focus: " + selectedRole + "\nPreferred Timezone: " + selectedTz + "\n\nDetails:\n" + notes + "\n";
-    return { subject: subject, body: body };
+  [nameInput, companyInput, notesInput].forEach(function (el) {
+    if (el) {
+      el.addEventListener("input", syncInquiryLinks);
+      el.addEventListener("change", syncInquiryLinks);
+    }
+  });
+
+  if (sendMailtoBtn) {
+    sendMailtoBtn.addEventListener("mousedown", syncInquiryLinks);
+    sendMailtoBtn.addEventListener("focus", syncInquiryLinks);
+    sendMailtoBtn.addEventListener("click", function () {
+      syncInquiryLinks();
+      if (helperNote) {
+        helperNote.removeAttribute("hidden");
+      }
+    });
   }
+
+  if (openGmailBtn) {
+    openGmailBtn.addEventListener("mousedown", syncInquiryLinks);
+    openGmailBtn.addEventListener("focus", syncInquiryLinks);
+    openGmailBtn.addEventListener("click", syncInquiryLinks);
+  }
+
+  syncInquiryLinks();
 
   var form = document.getElementById("hire-inquiry-form");
   if (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var brief = buildBrief();
-      var mailtoUrl = "mailto:casipong12345melanio@gmail.com?subject=" + encodeURIComponent(brief.subject) + "&body=" + encodeURIComponent(brief.body);
-      var a = document.createElement("a");
-      a.href = mailtoUrl;
-      a.style.display = "none";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-    });
-  }
-
-  var openGmailBtn = document.getElementById("open-gmail-btn");
-  if (openGmailBtn) {
-    openGmailBtn.addEventListener("click", function () {
-      var brief = buildBrief();
-      var gmailUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=casipong12345melanio@gmail.com&su=" + encodeURIComponent(brief.subject) + "&body=" + encodeURIComponent(brief.body);
-      window.open(gmailUrl, "_blank", "noopener,noreferrer");
+      syncInquiryLinks();
+      if (sendMailtoBtn) sendMailtoBtn.click();
     });
   }
 

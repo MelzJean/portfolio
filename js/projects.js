@@ -25,9 +25,13 @@
         var match = filter === "all" || card.getAttribute("data-category") === filter;
         if (match) {
           card.removeAttribute("hidden");
+          card.classList.remove("hidden");
+          card.style.display = "";
           visibleCount += 1;
         } else {
           card.setAttribute("hidden", "");
+          card.classList.add("hidden");
+          card.style.display = "none";
         }
       });
 

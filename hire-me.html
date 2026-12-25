@@ -4,15 +4,15 @@
   <title>Hire Me — Melanio J. Casipong Jr. | Technical &amp; Customer Support Specialist</title>
   <meta name="description" content="Hire Melanio J. Casipong Jr. for Technical &amp; Customer Support, Virtual Assistance, and Operations SOPs across US &amp; AU timezones.">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script src="js/tailwind-config.js"></script>
+  <script src="js/tailwind-config.js?v=4"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <link rel="stylesheet" href="css/main.css">
-  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/main.css?v=4">
+  <script src="js/theme-init.js?v=4"></script>
 </head>
 <body class="min-h-[1024px] bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container" data-stitch-vh="min-h-[1024px]===min-h-screen">
   <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-gutter-md focus:left-gutter-md focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded focus:bg-light-primary focus:text-light-on-primary">
@@ -134,21 +134,24 @@
             </label>
 
             <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-              <button id="send-mailto-btn" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container">
+              <a id="send-mailto-btn" href="mailto:casipong12345melanio@gmail.com?subject=Technical%20%26%20Customer%20Support" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
                 <span>Open Pre-Filled Email</span>
-              </button>
+              </a>
 
-              <button id="open-gmail-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <a id="open-gmail-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=casipong12345melanio@gmail.com&amp;su=Technical%20%26%20Customer%20Support" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
                 <span>Open in Gmail</span>
-              </button>
+              </a>
 
               <button id="copy-brief-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_copy</span>
                 <span id="copy-brief-label">Copy Inquiry Brief</span>
               </button>
             </div>
+            <p id="mailto-helper-note" hidden class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Requested your device’s default mail app. If no desktop mail app is set up, click <strong class="text-light-on-surface dark:text-dark-on-surface">Open in Gmail</strong> or <strong class="text-light-on-surface dark:text-dark-on-surface">Copy Inquiry Brief</strong>.
+            </p>
           </form>
 
           <!-- Right 5 Cols: Direct Contact & Credentials -->
@@ -220,8 +223,8 @@
     </div>
   </footer>
 
-  <script src="js/theme-toggle.js"></script>
-  <script src="js/hire.js"></script>
+  <script src="js/theme-toggle.js?v=4"></script>
+  <script src="js/hire.js?v=4"></script>
 
 
 </body></html>
