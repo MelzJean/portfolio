@@ -11,11 +11,48 @@
   var helperNote = document.getElementById("mailto-helper-note");
 
   function buildBrief() {
-    var name = (nameInput && nameInput.value || "").trim() || "Hiring Team";
-    var company = (companyInput && companyInput.value || "").trim();
-    var notes = (notesInput && notesInput.value || "").trim() || "Interested in discussing support coverage and availability.";
-    var subject = selectedRole + (company ? " \u2014 " + company : "");
-    var body = "Hi Melanio,\n\nName: " + name + (company ? "\nCompany: " + company : "") + "\nRole Focus: " + selectedRole + "\nPreferred Timezone: " + selectedTz + "\n\nDetails:\n" + notes + "\n";
+    var rawName = (nameInput && nameInput.value || "").trim();
+    var rawCompany = (companyInput && companyInput.value || "").trim();
+    var rawNotes = (notesInput && notesInput.value || "").trim();
+
+    var subject = "Inquiry: " + selectedRole + (rawCompany ? " \u2014 " + rawCompany : "");
+
+    var intro = "I came across your portfolio and would like to inquire about a " +
+      selectedRole + " opportunity" +
+      (rawCompany ? " with " + rawCompany : "") +
+      ", aligned to the " + selectedTz + " timezone.";
+
+    var detailsParagraph;
+    if (!rawNotes) {
+      detailsParagraph = "We would love to share more about our support queue, core tools, and target start date to see how your experience can support our day-to-day operations.";
+    } else if (!/[.!?]$/.test(rawNotes) && !/\n/.test(rawNotes) && rawNotes.split(/\s+/).length <= 7) {
+      detailsParagraph = "Our workflow involves " + rawNotes + ", and we would love to discuss how your experience can support our day-to-day operations.";
+    } else {
+      detailsParagraph = /[.!?]$/.test(rawNotes) ? rawNotes : rawNotes + ".";
+    }
+
+    var closing = "Please let me know your current availability for a quick intro call and next steps.";
+
+    var signOffLines = ["Best regards,"];
+    if (rawName && rawCompany) {
+      signOffLines.push(rawName);
+      signOffLines.push(rawCompany);
+    } else if (rawName) {
+      signOffLines.push(rawName);
+    } else if (rawCompany) {
+      signOffLines.push(rawCompany + " Hiring Team");
+    } else {
+      signOffLines.push("[Your Name]");
+    }
+
+    var body = [
+      "Hi Melanio,",
+      intro,
+      detailsParagraph,
+      closing,
+      signOffLines.join("\n")
+    ].join("\n\n") + "\n";
+
     return { subject: subject, body: body };
   }
 
