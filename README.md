@@ -9,7 +9,7 @@ Technical & Customer Support Virtual Assistant based in Limay, Bataan, Philippin
 
 ## What's Inside
 - **Core Services & Tools:** Customer support, admin/operations, SOP documentation, and technical workflows
-- **Work Samples:** Mock ticket resolutions, a 1-page client onboarding SOP, and real technical projects (`RidePerfect-Tuner`, `BuildWise`)
+- **Work Samples:** Mock ticket resolutions, a 1-page client onboarding SOP, and real technical projects application for Android and Windows OS.
 - **Contact:** Direct links for inquiries and project collaborations
 
 ## Tech Stack
