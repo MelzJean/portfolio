@@ -1,0 +1,167 @@
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes orbFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  75%,
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes panelReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes scrollPop {
+  from {
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes deckDealNext {
+  0% {
+    opacity: 0.45;
+    transform: translate3d(32px, -10px, 0) rotate(3.2deg) scale(0.95);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(-3px, 2px, 0) rotate(-0.5deg) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes deckDealPrev {
+  0% {
+    opacity: 0.45;
+    transform: translate3d(-32px, -10px, 0) rotate(-3.2deg) scale(0.95);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(3px, 2px, 0) rotate(0.5deg) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+.hero-stagger-1 { animation: heroFadeUp 520ms cubic-bezier(0.22, 1, 0.36, 1) 40ms both; }
+.hero-stagger-2 { animation: heroFadeUp 560ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both; }
+.hero-stagger-3 { animation: heroFadeUp 600ms cubic-bezier(0.22, 1, 0.36, 1) 200ms both; }
+.hero-stagger-4 { animation: heroFadeUp 640ms cubic-bezier(0.22, 1, 0.36, 1) 260ms both; }
+
+.orb-float {
+  animation: orbFloat 9s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.orb-float-delayed {
+  animation: orbFloat 11s ease-in-out 1.5s infinite alternate-reverse;
+  will-change: transform;
+}
+
+.pulse-ring {
+  animation: pulseRing 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.panel-reveal {
+  animation: panelReveal 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.scroll-pop {
+  animation: scrollPop 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.deck-deal-next {
+  animation: deckDealNext 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.deck-deal-prev {
+  animation: deckDealPrev 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.deck-stack:hover .deck-back-1 {
+  transform: translate3d(6px, 4px, 0) rotate(2deg);
+}
+
+.deck-stack:hover .deck-back-2 {
+  transform: translate3d(-6px, 8px, 0) rotate(-2.5deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-stagger-1,
+  .hero-stagger-2,
+  .hero-stagger-3,
+  .hero-stagger-4,
+  .orb-float,
+  .orb-float-delayed,
+  .pulse-ring,
+  .panel-reveal,
+  .scroll-pop,
+  .deck-deal-next,
+  .deck-deal-prev {
+    animation: none !important;
+  }
+}
